@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Sakthi Dental Clinic in Hosur to enquire about dental treatments and appointments.">
+    <title>Contact Us | Sakthi Dental Clinic</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="container nav-container">
+        <a href="index.html" class="logo">Sakthi <span>Dental Clinic</span></a>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+        <nav class="nav-links" id="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="treatments.html">Treatments</a>
+            <a href="faq.html">FAQs</a>
+            <a href="contact.html" class="active">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section class="contact-hero">
+        <div class="container">
+            <p class="eyebrow">LET'S CONNECT</p>
+            <h1>We're Here to <span>Help You Smile</span></h1>
+            <p>Have a question or want to arrange a visit? Get in touch with our team.</p>
+        </div>
+    </section>
+
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-layout">
+
+                <div class="contact-form-card">
+                    <p class="eyebrow">SEND US A MESSAGE</p>
+                    <h2>Get in Touch</h2>
+                    <p class="form-intro">Fill in the details below and let us know how we can help.</p>
+
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required pattern="[0-9+() -]{7,20}">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="How can we help you?"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn">Submit Message</button>
+                        <p id="form-message" class="form-message" role="status"></p>
+                    </form>
+                </div>
+
+                <div class="contact-info-card">
+                    <p class="eyebrow">VISIT OUR CLINIC</p>
+                    <h2>Contact Information</h2>
+
+                    <div class="contact-info-item">
+                        <span class="info-icon">⌖</span>
+                        <div>
+                            <h3>Our Address</h3>
+                            <p>B2/8, SBM Layout, Anthivadi, Hosur, Tamil Nadu 635109, India</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <span class="info-icon">☎</span>
+                        <div>
+                            <h3>Phone Numbers</h3>
+                            <p><a href="tel:+919862890897">+91 9862890897</a></p>
+                            <p><a href="tel:+919363298118">+91 9363298118</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <span class="info-icon">✉</span>
+                        <div>
+                            <h3>Email Address</h3>
+                            <p><a href="mailto:info@sakthidentalclinic.in">info@sakthidentalclinic.in</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <span class="info-icon">◷</span>
+                        <div>
+                            <h3>Clinic Timings</h3>
+                            <p>Sunday – Saturday</p>
+                            <p>9:00 AM – 7:00 PM</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-note">
+                        <h3>Plan Your Visit</h3>
+                        <p>Please contact the clinic to confirm doctor availability before your visit.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="container footer-content">
+        <div>
+            <h3>Sakthi Dental Clinic</h3>
+            <p>Thoughtful dental care for healthier, happier smiles.</p>
+            <p>B2/8, SBM Layout, Anthivadi, Hosur, Tamil Nadu 635109, India</p>
+        </div>
+        <div>
+            <h4>Quick Links</h4>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="treatments.html">Treatments</a>
+            <a href="faq.html">FAQs</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <div>
+            <h4>Contact</h4>
+            <p>+91 9862890897</p>
+            <p>+91 9363298118</p>
+            <p>info@sakthidentalclinic.in</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>© <span id="year"></span> Sakthi Dental Clinic. All rights reserved.</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
