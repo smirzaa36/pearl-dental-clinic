@@ -1,5 +1,5 @@
 
-
+// Pearl Dental Clinic - Website JavaScript
 document.addEventListener("DOMContentLoaded", function () {
 
     // Mobile navigation
